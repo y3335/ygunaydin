@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exotic Island Escape</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <section class="scene" id="scene" aria-label="Exotic Island Escape interactive scene">
+      <div class="horizon" aria-hidden="true"></div>
+      <div class="wave-field wave-far" aria-hidden="true"></div>
+      <div class="wave-field wave-mid" aria-hidden="true"></div>
+      <div class="wave-field wave-near" aria-hidden="true"></div>
+      <div class="sun" aria-hidden="true"></div>
+      <div class="cloud cloud-a" aria-hidden="true"></div>
+      <div class="cloud cloud-b" aria-hidden="true"></div>
+      <div class="water-ring ring-a" aria-hidden="true"></div>
+      <div class="water-ring ring-b" aria-hidden="true"></div>
+
+      <div class="helicopter" id="helicopter" aria-hidden="true">
+        <div class="rotor rotor-main"></div>
+        <div class="rotor rotor-tail"></div>
+        <div class="tail"></div>
+        <div class="tail-fin"></div>
+        <div class="body-shell">
+          <div class="window"></div>
+          <div class="door"></div>
+        </div>
+        <div class="skids"></div>
+        <div class="ladder" id="ladder">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="island" id="island">
+        <div class="shore" aria-hidden="true"></div>
+        <div class="beach-texture" aria-hidden="true"></div>
+        <div class="rocks rocks-a" aria-hidden="true"></div>
+        <div class="rocks rocks-b" aria-hidden="true"></div>
+        <div class="smoke smoke-1" aria-hidden="true"></div>
+        <div class="smoke smoke-2" aria-hidden="true"></div>
+        <div class="smoke smoke-3" aria-hidden="true"></div>
+
+        <div class="volcano" aria-hidden="true">
+          <div class="lava"></div>
+        </div>
+
+        <div class="palm palm-1" aria-hidden="true"><i></i></div>
+        <div class="palm palm-2" aria-hidden="true"><i></i></div>
+        <div class="palm palm-3" aria-hidden="true"><i></i></div>
+        <div class="palm palm-4" aria-hidden="true"><i></i></div>
+        <div class="palm palm-5" aria-hidden="true"><i></i></div>
+        <div class="plant plant-1" aria-hidden="true"></div>
+        <div class="plant plant-2" aria-hidden="true"></div>
+        <div class="plant plant-3" aria-hidden="true"></div>
+        <div class="plant plant-4" aria-hidden="true"></div>
+        <div class="plant plant-5" aria-hidden="true"></div>
+
+        <div class="people" id="people" aria-hidden="true"></div>
+      </div>
+
+      <div class="hud">
+        <h1>Exotic Island Escape</h1>
+        <p id="statusText">Click anywhere to call the helicopter.</p>
+      </div>
+    </section>
+
+    <div class="modal" id="nameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <form class="name-card" id="nameForm">
+        <label id="modalTitle" for="nameInput">Who gets rescued?</label>
+        <div class="input-row">
+          <input id="nameInput" type="text" autocomplete="off" maxlength="24" placeholder="Type a name" required>
+          <button type="submit">Enter</button>
+        </div>
+        <p id="guessText">Press Enter to send one passenger up the ladder.</p>
+      </form>
+    </div>
+
+    <audio id="helicopterAudio" src="helikopter.mp4" preload="auto" loop></audio>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
